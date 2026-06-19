@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.xlsx
+*.pkl
+eda_report.txt
+data_info.txt
